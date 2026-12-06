@@ -17,14 +17,3 @@ android/captures/
 .vscode/
 output/
 tmp/
-# Publish hygiene & bloat exclusions
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-android/local.properties
-__pycache__/
-.venv/
-coverage/
-*.aab
